@@ -1,0 +1,189 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "9674800b0d85f6a1f23e365472c5003b4870eee7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9674800b0d85f6a1f23e365472c5003b4870eee7/D5/S3/Combinatorics/EdgeLabeling/DDMOGTwoNodeOrnaments.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "scope": "in_scope",
+      "statement": "For an integer $p\\ge1$, let $L_{\\min}(p)$ be the least integer $L\\ge3$\nfor which $p$ disjoint directed $L$-cycles form a two-node ornament by\nthe unshifted weighted sum on some finite DDMOG. Then\n\\[\n L_{\\min}(p)=\n \\begin{cases}\n 8 & p=1,\\\\\n 3 & 4\\mid p\\ \\text{or }p\\text{ is odd and }p\\ge5,\\\\\n 4 & p=3\\ \\text{or }p\\equiv2\\pmod4.\n \\end{cases}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-two-node-ornaments"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:1:s2",
+      "kind": "paper",
+      "label": "Proposition",
+      "lean_source": {
+        "revision": "9674800b0d85f6a1f23e365472c5003b4870eee7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9674800b0d85f6a1f23e365472c5003b4870eee7/D5/S3/Combinatorics/EdgeLabeling/DDMOGTwoNodeOrnaments.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "scope": "in_scope",
+      "statement": "Let $p=2r+1$ for an integer $r\\ge1$, and let $a$ be a positive integer.\nFor $p$ disjoint directed triangles to form a two-node ornament with\nattachment labels $a,2a$ on a DDMOG of order $n$, one needs\n\\[\n a\\mid p,\\qquad 2a\\le n\\le N_a:=3r^2-2-\\frac{a^2-1}{2}.\n\\]\nIf $a\\mid p$ and $N_a\\ge2a$, the maximum $N_a$ is attained.\nAt that order the triples and their cyclic orders are unique up to\npermuting the triangles and reversing all of them.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-two-node-ornaments"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:1:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9674800b0d85f6a1f23e365472c5003b4870eee7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9674800b0d85f6a1f23e365472c5003b4870eee7/D5/S3/Combinatorics/EdgeLabeling/DDMOGTwoNodeOrnaments.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "scope": "in_scope",
+      "statement": "For $r\\ge2$, the maximum base order for $2r+1$ disjoint directed\ntriangles in a two-node ornament is $3r^2-2$. Only nodes $1,2$ attain\nit. Three directed triangles cannot form a two-node ornament.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-two-node-ornaments"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9674800b0d85f6a1f23e365472c5003b4870eee7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9674800b0d85f6a1f23e365472c5003b4870eee7/D5/S3/Combinatorics/EdgeLabeling/DDMOGTwoNodeOrnaments.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "scope": "in_scope",
+      "statement": "With base order free, the fewest directed $L$-cycles in a two-node\nornament is four for $L=3$, two for $L=4$ and one for $4\\mid L$,\n$L\\ge8$. Even allowing unequal lengths, a two-node ornament of disjoint\ndirected cycles has at least eight vertices, and eight suffice.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-two-node-ornaments"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s5",
+      "contributor": null,
+      "identity": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:1:s5",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "9674800b0d85f6a1f23e365472c5003b4870eee7",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/9674800b0d85f6a1f23e365472c5003b4870eee7/D5/S3/Combinatorics/EdgeLabeling/DDMOGTwoNodeOrnaments.lean"
+      },
+      "lineage": "collected:aceska-lort-ripperger-wilcher-two-node-ornaments:s5",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "aceska-lort-ripperger-wilcher-two-node-ornaments",
+      "scope": "in_scope",
+      "statement": "For a disjoint union of directed cycles forming an unshifted ornament\non a DDMOG of order $n$, translating every cycle label by an integer\n$t>0$ gives an ornament on any DDMOG of order $n+t$ precisely when\neach attachment node receives as many arcs from the cycles as it sends\nto them. Five directed triangles form a two-node ornament at order ten\nand at no larger order, even with relabeling.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher",
+      "toolchain": null,
+      "version": 1,
+      "work": "aceska-lort-ripperger-wilcher-two-node-ornaments"
+    }
+  ]
+}
