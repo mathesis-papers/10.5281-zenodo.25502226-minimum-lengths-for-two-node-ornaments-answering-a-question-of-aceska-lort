@@ -5,13 +5,15 @@
 We answer Question 1.10 of Aceska, Lort, Ripperger and Wilcher (arXiv:2611.10196v1, §1.2, p. 4) for two attachment nodes by balancing triangle midpoints. With the base order free, the least common length of p cycles is eight for p = 1, three for positive multiples of four and odd p ≥ 5, and four otherwise. For 2r + 1 triangles with r ≥ 2, the largest possible base order is 3r² − 2. We also determine this maximum for prescribed attachment labels.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25502227](https://doi.org/10.5281/zenodo.25502227)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25502226](https://doi.org/10.5281/zenodo.25502226)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [aceska-lort-ripperger-wilcher-two-node-ornaments](https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-two-node-ornaments?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/aceska-lort-ripperger-wilcher-two-node-ornaments?version=1
+Haobo Ma, Wenlin Zhang (2026). Minimum lengths for two-node ornaments answering a question of Aceska, Lort, Ripperger and Wilcher. Mathesis, version 1. https://doi.org/10.5281/zenodo.25502227
 
 ## Statement progress
 
